@@ -1,0 +1,1 @@
+{"source":{"width":32,"height":32,"type":"float","color":"rgb","fullrange":true,"colorspace":{"matrix":"rgb","transfer":"linear","primaries":"2020"}},"target":{"width":32,"height":32,"type":"half","color":"yuv","fullrange":true,"subsample_w":1,"colorspace":{"matrix":"2020_ncl","transfer":"st_2084","primaries":"2020"}},"params":{"dither_type":"random","cpu":"none"}}

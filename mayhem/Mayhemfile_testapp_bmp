@@ -1,0 +1,11 @@
+project: savantenvs/zimg
+target: testapp-bmp
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/testapp-bmp/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_testapp_bmp
+    libfuzzer: true
+    timeout: 10

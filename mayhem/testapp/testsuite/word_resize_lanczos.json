@@ -1,0 +1,1 @@
+{"source":{"width":97,"height":33,"type":"word","color":"grey","depth":16},"target":{"width":41,"height":65,"type":"byte","depth":8},"params":{"dither_type":"ordered","filter":{"name":"lanczos","param_a":4,"param_b":0},"filter_uv":{"name":"spline36","param_a":0,"param_b":0}}}

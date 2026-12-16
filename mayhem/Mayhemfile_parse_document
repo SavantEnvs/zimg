@@ -1,0 +1,11 @@
+project: savantenvs/zimg
+target: parse-document
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/parse-document/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_parse_document
+    libfuzzer: true
+    timeout: 10

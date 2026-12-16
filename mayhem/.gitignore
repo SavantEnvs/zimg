@@ -1,0 +1,6 @@
+# Build trees and fuzz binaries written by mayhem/build.sh (removed by `git clean -ffdX`, rebuilt by build.sh).
+/build/
+/out/
+# Upstream's root .gitignore ignores every path named `testapp`; keep this layer's per-target dirs tracked.
+!testapp/
+!testapp-bmp/
